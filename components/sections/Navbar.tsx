@@ -50,7 +50,7 @@ export default function Navbar({ onBooking }: NavbarProps) {
       <motion.header
         initial={{ y: -80, opacity: 0 }}
         animate={{ y: 0, opacity: 1 }}
-        transition={{ duration: 0.6, ease: [0.23, 1, 0.32, 1] }}
+        transition={{ duration: 0.6, ease: "easeOut" }}
         className={`fixed top-0 left-0 right-0 z-[1000] transition-all duration-500 ${
           scrolled
             ? 'bg-[#0C0C0C]/95 backdrop-blur-md border-b border-[#2A2A2A] py-3'
@@ -119,7 +119,7 @@ export default function Navbar({ onBooking }: NavbarProps) {
             initial={{ opacity: 0, x: '100%' }}
             animate={{ opacity: 1, x: 0 }}
             exit={{ opacity: 0, x: '100%' }}
-            transition={{ duration: 0.4, ease: [0.23, 1, 0.32, 1] }}
+            transition={{ duration: 0.4, ease: "easeOut" }}
             className="fixed inset-0 z-[999] bg-[#0C0C0C] flex flex-col"
           >
             {/* Gold top */}
